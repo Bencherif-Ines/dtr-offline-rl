@@ -11,7 +11,7 @@ All data is simulated. Results do not transfer to clinical use.
 
 ## Team
 
-Ines (lead), Soundous, Manel, Randa, Asma
+Ines, Soundous, Manel, Randa, Asma (Will add yall links later on)
 
 ## Setup
 
