@@ -18,10 +18,11 @@ Ines, Soundous, Manel, Randa, Asma (Will add yall links later on)
 Use Python 3.10.
 
 ```bash
-(Get-Content README.md) -replace "<this repo's URL>", 'https://github.com/Bencherif-Ines/dtr-offline-rl.git' -replace '<repo folder>', 'dtr-offline-rl' -replace '^python3\.10 -m venv (\S+)$', 'python3.10 -m venv $1        # Windows: py -3.10 -m venv $1' | Set-Content README.md -Encoding ascii
-git add README.md
-git commit -m "Fix setup instructions"
-git push
+git clone --recurse-submodules https://github.com/Bencherif-Ines/dtr-offline-rl.git
+cd dtr-offline-rl
+python3.10 -m venv .venv        # Windows: py -3.10 -m venv .venv
+source .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
 ```
 
 FQE needs its own environment, because d3rlpy and DTRGym require different NumPy versions:
