@@ -74,4 +74,3 @@ Put the `.db` files in `data/hparams/`.
 ## Credits
 
 Built on [DTR-Bench](https://github.com/GilesLuo/DTR-Bench), [DTRGym](https://github.com/GilesLuo/DTRGym), [EpiCare](https://github.com/Grosenick-Lab-Cornell/EpiCare) and [d3rlpy](https://github.com/takuseno/d3rlpy). Code adapted from EpiCare keeps its Apache 2.0 notice.
-# dtr-offline-rl

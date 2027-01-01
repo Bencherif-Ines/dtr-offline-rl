@@ -1,0 +1,4 @@
+# Separate environment: d3rlpy installs NumPy 2, DTRGym needs NumPy 1.25.
+d3rlpy==2.8.1
+h5py
+pyyaml

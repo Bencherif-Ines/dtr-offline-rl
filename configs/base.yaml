@@ -1,0 +1,26 @@
+# Shared by every experiment. Change values here, never inside a script.
+seeds: [0, 1, 2]
+gamma: 0.95
+
+reproduction:
+  setting: 1
+  discrete_envs: [AhnChemoEnv, GhaffariCancerEnv, OberstSepsisEnv, SimGlucoseEnv]
+  continuous_envs: [AhnChemoEnv, GhaffariCancerEnv, SimGlucoseEnv]
+  discrete_algos: [DQN, DDQN, DDQN-dueling, C51, discrete-SAC]
+  continuous_algos: [DDPG, TD3, SAC]
+  num_actions: {AhnChemoEnv: 11, SimGlucoseEnv: 11, GhaffariCancerEnv: 25, OberstSepsisEnv: 8}
+
+offline:
+  envs: [AhnChemoEnv, OberstSepsisEnv]
+  algos: [CQL, IQL, BC]
+  low_dose_share: {balanced: 0.333, moderate: 0.70, severe: 0.90}
+  episodes: {AhnChemoEnv: 200, OberstSepsisEnv: 5000}
+
+ope:
+  estimators: [IS, WIS, PDIS, FQE]
+  epsilon_soft: 0.01
+
+shaping:
+  env: AhnChemoEnv
+  normal_cell_threshold: 0.8
+  max_dose_change: 0.2

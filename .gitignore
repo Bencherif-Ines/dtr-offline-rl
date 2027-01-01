@@ -1,0 +1,17 @@
+# environments
+.venv*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# large or generated files: share these through Drive or Kaggle
+data/*
+!data/.gitkeep
+results/**/*.pth
+results/**/*.pt
+results/**/events.out.tfevents*
+wandb/
+*.db
+*.hdf5
+*.h5

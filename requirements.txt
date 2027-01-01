@@ -1,0 +1,12 @@
+# Simulators and online baselines. Python 3.10.
+DTRGym==0.1.0
+tianshou==0.5.0
+numpy==1.25.2
+optuna==3.2.0
+wandb
+tensorboard
+h5py
+pyyaml
+pandas
+matplotlib
+seaborn
